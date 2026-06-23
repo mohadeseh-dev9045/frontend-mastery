@@ -7,7 +7,6 @@ My journey to become a professional frontend developer.
 - HTML
 - CSS
 - JavaScript
-- TypeScript
 - React
 
 ## Progress
